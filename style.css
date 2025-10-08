@@ -1,0 +1,67 @@
+body {
+font-family: "Arial", sans-serif;
+max-width: 480px;
+margin: 40px auto;
+padding: 0 10px;
+}
+
+
+h1 {
+text-align: center;
+margin-bottom: 20px;
+}
+
+input, button {
+display: block;
+width: 100%;
+padding: 10px;
+margin-bottom: 10px;
+box-sizing: border-box;
+font-size: 16px;
+}
+
+
+button {
+background-color: #2196f3;
+color: white;
+border: none;
+cursor: pointer;
+border-radius: 5px;
+}
+
+
+button:hover {
+background-color: #1976d2;
+}
+
+
+ul {
+list-style: none;
+padding: 0;
+}
+
+li {
+background: #e7ebee;
+margin-bottom: 10px;
+padding: 12px;
+border-radius: 5px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.contact-info {
+flex-grow: 1;
+}
+
+
+
+delete-btn {
+background: #e74c3c;
+border: none;
+color: rgb(25, 123, 153);
+padding: 6px 12px;
+border-radius: 5px;
+cursor: pointer;
+}
+
